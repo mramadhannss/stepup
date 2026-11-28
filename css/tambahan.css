@@ -1,0 +1,13 @@
+/* style halaman keranjang & pesanan */
+.page-wrap { max-width: 1000px; margin: 0 auto; padding: 24px 24px 64px; }
+.page-wrap h1 { font-size: 32px; margin-bottom: 24px; font-family:'Times New Roman',Times,serif; }
+.cart-row { display:flex; gap:16px; align-items:center; padding:16px 0; border-bottom:1px solid #e5e5e5; }
+.cart-row img { width:90px; height:90px; object-fit:cover; border-radius:8px; border:1px solid #eee; }
+.cart-row .info { flex:1; }
+.cart-row .info h3 { font-size:16px; margin:0 0 4px; }
+.qty { display:flex; align-items:center; gap:8px; }
+.qty form { margin:0; }
+.qty button { width:30px; height:30px; border:1px solid #111; background:#fff; border-radius:6px; cursor:pointer; }
+.qty button:hover { background:#111; color:#fff; }
+.cart-total { display:flex; justify-content:space-between; align-items:center; margin-top:24px; font-size:20px; font-weight:bold; }
+.empty-box { text-align:center; padding:64px 0; color:#666; }
