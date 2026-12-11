@@ -535,19 +535,6 @@
                 Step into your style. Discover footwear for every moment, every move, and every journey.
               </p>
             </div>
-            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
-              <h6 class="text-uppercase fw-bold mb-4">SHOP</h6>
-              <p><a href="men.html" class="text-reset">Men</a></p>
-              <p><a href="women.html" class="text-reset">Women</a></p>
-              <p><a href="kids.html" class="text-reset">Kids</a></p>
-            </div>
-            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
-              <h6 class="text-uppercase fw-bold mb-4">Customer Service</h6>
-              <p><a href="contact.html" class="text-reset">Contact Us</a></p>
-              <p><a href="faq.html" class="text-reset">FAQ</a></p>
-              <p><a href="shipping.html" class="text-reset">Shipping Policy</a></p>
-              <p><a href="returns.html" class="text-reset">Returns & Exchanges</a></p>
-            </div>
             <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
               <h6 class="text-uppercase fw-bold mb-4">Get In Touch</h6>
               <p><i class="fas fa-home me-3"></i> Indonesia, Jakarta, Thamrin</p>
